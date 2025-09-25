@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    background-color: #f3e5d8;
+}
+
+hr {
+    margin: 15px 0.5px;
+    border: none;
+    height: 1px;
+    background-color: #f3e5d8;
+    border-color: #f3e5d8;
+}
+
+ol {
+    margin-left: 18px;
+    color: hsl(332, 51%, 32%);
+}
+
+.recipe-image {
+    border-radius: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.absolute {
+    width: 80%;
+    background-color: #ffffff;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 90px;
+    border-radius: 35px;
+    padding: 45px;
+}
+
+.menu h1 {
+    font-family: 'Young serif';
+    color: #333333;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.menu p {
+    font-family: 'Multiple';
+    font-size: 16px;
+    color: #555555;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.recipe-info {
+    background-color: hsl(330, 100%, 98%);
+    text-align: left;
+    margin-bottom: 45px;
+}
+
+
+.instructions {
+  font-family: "Outfit", sans-serif;
+  color: hsl(332, 51%, 32%);
+  font-size: 1.5rem;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.time {
+  font-family: "Multiple", sans-serif;
+  color: #555555;
+  font-size: 16px;
+  padding-top: 15px;
+  padding-left: 37px;
+  line-height: 30px;
+  padding-bottom: 20px;
+}
+
+.date {
+  font-family: "Young Serif", sans-serif;
+  color: hsl(14, 45%, 36%);
+  margin-top: 40px;
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+.space {
+    font-family: "Multiple", sans-serif;
+    text-align: left;
+    color: #555555;
+    font-size: 16px;
+    padding-top: 15px;
+    padding-left: 18px;
+    line-height: 30px;
+}
+
+.flavor {
+  text-align: left;
+  width: 40%;
+  font-size: 18px ;
+}
+
+.item {
+    display: flex;
+    line-height: 40px;
+}
+
+.price {
+    color: hsl(14, 45%, 36%);
+    font-size: 20px
+}
+
+.one {
+    color: #333333;
+    font-size: 25px;
+}
+
